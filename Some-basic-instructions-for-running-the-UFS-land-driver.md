@@ -6,6 +6,8 @@
 
 2) Clone the ccpp-physics repository and checkout a known working commit:
 
+`cd ..`
+
 `git clone https://github.com/NCAR/ccpp-physics.git`
 
 `cd ccpp-physics`
