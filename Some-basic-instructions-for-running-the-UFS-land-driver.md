@@ -7,7 +7,9 @@
 2) Clone the ccpp-physics repository and checkout a known working commit:
 
 `git clone https://github.com/NCAR/ccpp-physics.git`
+
 `cd ccpp-physics`
+
 `git checkout b127d9bbe9ea7`
 
 3) Make sure your computer has a Fortran compiler and NetCDF software installed.
