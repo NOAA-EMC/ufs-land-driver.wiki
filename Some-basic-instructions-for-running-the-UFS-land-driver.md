@@ -1,26 +1,30 @@
 # ufs-land-driver: a simple land driver for the UFS land models
 
-1) First clone these 2 repositories: 
+1) Clone the ufs-land-driver repository: 
 
 `git clone https://github.com/barlage/ufs-land-driver.git`
 
+2) Clone the ccpp-physics repository and checkout a known working commit:
+
 `git clone https://github.com/NCAR/ccpp-physics.git`
+`cd ccpp-physics`
+`git checkout b127d9bbe9ea7`
 
-2) Make sure your computer has a Fortran compiler and NetCDF software installed.
+3) Make sure your computer has a Fortran compiler and NetCDF software installed.
 
-3) Navigate to driver
+4) Navigate to driver
 
-`cd ufs-land-driver`
+`cd ../ufs-land-driver`
 
-4) Create a `user_build_config` file
+5) Create a `user_build_config` file
 
 `./configure`
 
-5) Edit the `user_build_config` file to setup compiler, and library paths (to be consistent with your environment if not done by default). 
+6) Edit the `user_build_config` file to setup compiler, and library paths (to be consistent with your environment if not done by default). 
 
-6) _Optional_ If the ufs-land-driver and ccpp-physics repositories were not cloned from the same directory, set the PHYSDIR to point to the top of the ccpp-physics directory.
+7) _Optional_ If the ufs-land-driver and ccpp-physics repositories were not cloned from the same directory, set the PHYSDIR to point to the top of the ccpp-physics directory.
 
-7) Compile the code
+8) Compile the code
 
 `make`
 
