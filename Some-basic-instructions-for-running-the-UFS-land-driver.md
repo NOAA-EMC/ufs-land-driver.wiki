@@ -24,7 +24,7 @@
 
 All the modules from **ccpp-physics** should be compiled in the `mod` directory, and all the drivers in the `driver` directory, and the executable is in the `run` directory.
 
-# Pre 2021-12-06 instruction (commit b3048d3a5)
+# Pre 2021-12-06 (commit b3048d3a5) instructions
 
 1) Clone the ufs-land-driver repository: 
 
