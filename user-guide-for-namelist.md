@@ -8,11 +8,11 @@
 ### 6. forcing
 Below are the options for each section, if we do not add that option on the namelist the default value will apply
 ## run_setup:
-* **static_file**: path to the static file directory ()
-* **init_file**: path to the initial condition file directory
-* **forcing_dir**: path to the forcing directory
+* **static_file**: path to the static file directory (is required)
+* **init_file**: path to the initial condition file directory (is required)
+* **forcing_dir**: path to the forcing directory (is required)
 * **output_dir**: path to the directory that the output files will save
-* **timestep_seconds**: 
+* **timestep_seconds**: time step of model output in seconds
 * **simulation_start**: [yyyy-mm-dd hh:mm:ss] can use this to run the driver using initial file or run the driver using restart_simulation
 * **simulation_end**: simulation end date [yyyy-mm-dd hh:mm:ss] (we can use this or number of run_days)
 * **run_days**: number of days to run. if we can use simulation_end, or we can specify the number of days/hours/minutues/seconds for model run
@@ -20,7 +20,7 @@ Below are the options for each section, if we do not add that option on the name
 * **run_minutes**: number of minutes to run
 * **run_seconds**: number of seconds to run
 * **run_timesteps**: number of timesteps to run
-* **separate_output**: set to ".true." is want to save the output files, if not se to ".false."
+* **separate_output**: set to ".true." is want to save the output files, if not se to ".false." (is required)
 * **location_start**: the location of the vector to start (can be total vector or part of the vector)
 * **location_end**: the location of the vector to end (should be greater than or equal to location start)
 * **restart_dir**: path to the directory that restart files will save
@@ -28,7 +28,7 @@ Below are the options for each section, if we do not add that option on the name
 * **restart_simulation**: set to ".true." if want to do restart simulation, if not set to ".false."(this is another option to run the driver)
 * **restart_date**: date of the initial restart file for restart simulation
 ## land_model_option:
-* **land_model**: choose land model: 1=noah, 2=noahmp
+* **land_model**: choose land model: 1=noah, 2=noahmp (is required)
 ## structure:
 * **num_soil_levels**: number of soil levels
 * **forcing_height**: forcing height [m]
